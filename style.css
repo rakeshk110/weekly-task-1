@@ -36,7 +36,7 @@
       font-weight: bold;
     }
 
-    input[type="color"] {
+    input{
       width: 60px;
       height: 40px;
       border: none;
@@ -113,3 +113,4 @@
       background: #ff4d4d;
       color: #fff;
     }
+
