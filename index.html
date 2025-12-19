@@ -4,123 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Color Picker Tool</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      font-family: Arial, Helvetica, sans-serif;
-    }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      background: #f2f2f2;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-
-    .container {
-      width: 900px;
-      background: #ffffff;
-      padding: 30px 40px;
-      border-radius: 12px;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
-    }
-
-    h1 {
-      text-align: center;
-      margin-bottom: 25px;
-    }
-
-    .top-controls {
-      display: flex;
-      align-items: center;
-      gap: 15px;
-      margin-bottom: 25px;
-    }
-
-    .top-controls label {
-      font-weight: bold;
-    }
-
-    input[type="color"] {
-      width: 60px;
-      height: 40px;
-      border: none;
-      cursor: pointer;
-    }
-
-    button {
-      padding: 8px 14px;
-      border: none;
-      border-radius: 6px;
-      cursor: pointer;
-      font-size: 14px;
-    }
-
-    .btn-random {
-      background: #1e90ff;
-      color: #fff;
-    }
-
-    .btn-copy {
-      background: orange;
-      color: #fff;
-      margin-left: 10px;
-    }
-
-    .content {
-      display: flex;
-      gap: 40px;
-      align-items: flex-start;
-    }
-
-    .color-preview {
-      width: 180px;
-      height: 180px;
-      border-radius: 8px;
-      background: red;
-    }
-
-    .color-info p {
-      font-size: 16px;
-      margin: 15px 0;
-    }
-
-    .history {
-      margin-top: 35px;
-    }
-
-    .history h2 {
-      margin-bottom: 15px;
-    }
-
-    .history-list {
-      display: grid;
-      grid-template-columns: repeat(12, 1fr);
-      gap: 15px;
-      margin-bottom: 15px;
-    }
-
-    .history-item {
-      width: 50px;
-      height: 50px;
-      border-radius: 6px;
-      cursor: pointer;
-      border: 2px solid #ddd;
-    }
-
-    .history-code {
-      font-size: 12px;
-      text-align: center;
-      margin-top: 4px;
-    }
-
-    .clear-btn {
-      background: #ff4d4d;
-      color: #fff;
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="container">
@@ -157,3 +41,4 @@
   <script src="script.js"></script>
 </body>
 </html>
+
